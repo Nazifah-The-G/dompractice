@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .comment-box{
+            border: 2px solid red;
+            background-color: burlywood;
+            border-radius: 10px;
+            padding: 10px;
+            margin-bottom: 20px;
+            
+        }
+    </style>
+</head>
+<body>
+    
+ <h1>All Comments Here</h1>
+ <div id="comment-container"> <div class="comment-box">
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Pariatur, quia?</p>
+ </div>
+ <div class="comment-box">
+    <p>Lorem ipsum dolor sit amet.</p>
+ </div>
+ <div class="comment-box">
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Provident.</p>
+ </div></div>
+ <textarea name="" id="comment-input" cols="80" rows="5"></textarea>
+ <button id="post-btn">Post</button>
+
+     <script>
+        // comment handle
+        document.getElementById('post-btn')
+        .addEventListener('click',function (){
+            const commentInput = document.getElementById("comment-input");
+            const newComment = commentInput.value;
+             const commentContainer = document.getElementById("comment-container");
+             const newCommentBox = document.createElement('div');
+             const addClass = newCommentBox.classList.add('comment-box');
+             newCommentBox.innerText = newComment;
+             commentContainer.appendChild(newCommentBox);
+
+
+        } )
+     </script>
+</body>
+</html>
